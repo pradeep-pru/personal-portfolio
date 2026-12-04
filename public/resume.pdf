@@ -1,0 +1,50 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1051 >>
+stream
+BT /F2 20 Tf 56 740 Td (PRADEEP R) Tj ET
+BT /F1 12 Tf 56 720 Td (Aspiring AI Engineer) Tj ET
+BT /F1 10 Tf 56 700 Td (Email: pradeepraganathan26@gmail.com  |  Phone: +91 94827 61530) Tj ET
+BT /F2 12 Tf 56 660 Td (EDUCATION) Tj ET
+BT /F2 10.5 Tf 56 642 Td (B.Tech Information Technology) Tj ET
+BT /F1 10 Tf 56 626 Td (V.S.B. College of Engineering Technical Campus  |  Expected Graduation: 2029) Tj ET
+BT /F2 12 Tf 56 586 Td (SKILLS) Tj ET
+BT /F1 10 Tf 56 568 Td (Languages: Python, Java) Tj ET
+BT /F1 10 Tf 56 552 Td (Libraries & Frameworks: Streamlit, Pandas, NumPy, Scikit-learn) Tj ET
+BT /F1 10 Tf 56 536 Td (Developer Tools: Git, VS Code) Tj ET
+BT /F2 12 Tf 56 496 Td (PROJECTS) Tj ET
+BT /F2 10.5 Tf 56 478 Td (1. Adaptive Quiz Generator) Tj ET
+BT /F1 10 Tf 56 462 Td (   A quiz generation project focused on creating adaptive assessment experiences.) Tj ET
+BT /F2 10.5 Tf 56 438 Td (2. NOVA MIND - Landslide Risk Monitoring) Tj ET
+BT /F1 10 Tf 56 422 Td (   A monitoring project focused on evaluating and tracking landslide risk conditions.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001354 00000 n 
+0000001424 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1499
+%%EOF
