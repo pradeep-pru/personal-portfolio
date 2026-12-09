@@ -15,7 +15,7 @@ export default function Education() {
       >
         <div className="mb-10">
           <p className="font-mono text-xs font-medium uppercase tracking-widest text-cyan-400">
-            04. Education
+            05. Education
           </p>
           <h2 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
             Academic Background

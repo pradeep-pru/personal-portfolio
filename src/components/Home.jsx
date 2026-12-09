@@ -1,4 +1,4 @@
-import { ArrowRight, Download, Mail, Phone, Sparkles } from 'lucide-react';
+import { ArrowRight, Download, Mail, Phone, Sparkles, Trophy } from 'lucide-react';
 import { educationList, personalInfo } from '../data/portfolioData';
 
 export default function Home() {
@@ -46,6 +46,14 @@ export default function Home() {
               className="inline-flex items-center gap-2 rounded-lg border border-zinc-800 bg-zinc-900/80 px-5 py-2.5 text-sm font-medium text-zinc-200 transition-all duration-200 hover:border-zinc-700 hover:bg-zinc-800 hover:text-white"
             >
               Contact Me
+            </a>
+
+            <a
+              href="#achievements"
+              className="inline-flex items-center gap-2 rounded-lg border border-zinc-800/80 bg-transparent px-4 py-2.5 text-sm font-medium text-zinc-400 transition-colors hover:border-zinc-700 hover:text-zinc-100"
+            >
+              <Trophy className="h-4 w-4" />
+              Hackathon highlights
             </a>
 
             <a
